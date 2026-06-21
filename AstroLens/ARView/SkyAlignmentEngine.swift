@@ -186,23 +186,33 @@ final class SkyAlignmentEngine: NSObject, ObservableObject, SkyAlignmentProvider
     }
 
     func screenPosition(for star: Star) -> CGPoint? {
+        screenPosition(ra: star.ra, dec: star.dec)
+    }
+
+    /// Projects any equatorial coordinate onto the screen using the exact same
+    /// gnomonic projection used for stars. `ra` is in hours, `dec` in degrees
+    /// (same units as the star catalog). Returns nil if off-screen or below the
+    /// horizon. Used by the planet overlay, which works in raw RA/Dec rather
+    /// than `Star`.
+    func screenPosition(ra: Double, dec: Double) -> CGPoint? {
         guard screenSize.width > 0, screenSize.height > 0 else { return nil }
         guard let loc = location else { return nil }
 
         let lat = loc.coordinate.latitude
         let lst = localSiderealTimeHours(longitudeDeg: loc.coordinate.longitude)
 
-        // Star RA/Dec → alt/az for this observer.
-        let (az, alt) = horizontal(fromRAHours: star.ra, decDeg: star.dec,
+        // RA/Dec → alt/az for this observer. `horizontal` normalizes the hour
+        // angle internally, so the RA = 0/24h wraparound is handled here too.
+        let (az, alt) = horizontal(fromRAHours: ra, decDeg: dec,
                                    latitudeDeg: lat, lstHours: lst)
         // Below the horizon → never visible.
         if alt < 0 { return nil }
 
-        // Build a world-frame unit vector for the star and project it through
-        // the same camera basis we derived from device attitude.
-        let starWorld = worldVector(azimuthRad: az.degreesToRadians,
-                                    altitudeRad: alt.degreesToRadians)
-        return project(worldVector: starWorld)
+        // Build a world-frame unit vector and project it through the same camera
+        // basis we derived from device attitude.
+        let world = worldVector(azimuthRad: az.degreesToRadians,
+                                altitudeRad: alt.degreesToRadians)
+        return project(worldVector: world)
     }
 
     func starsInView() -> [Star] {

@@ -12,6 +12,7 @@ protocol StarChatProviding {
 /// down through the SwiftUI environment.
 final class AppServices: ObservableObject {
     let starQuery: StarQuerying
+    let planetQuery: PlanetQuerying
     let logger: ObservationLogging
     let chat: StarChatProviding
     /// Set by the AR view once its session is live. Other modules treat nil as
@@ -20,11 +21,13 @@ final class AppServices: ObservableObject {
 
     init(
         starQuery: StarQuerying,
+        planetQuery: PlanetQuerying,
         logger: ObservationLogging,
         chat: StarChatProviding,
         alignment: SkyAlignmentProvider? = nil
     ) {
         self.starQuery = starQuery
+        self.planetQuery = planetQuery
         self.logger = logger
         self.chat = chat
         self.alignment = alignment
@@ -34,6 +37,7 @@ final class AppServices: ObservableObject {
     static var preview: AppServices {
         AppServices(
             starQuery: MockStarQuery(),
+            planetQuery: MockPlanetQuery(),
             logger: MockLogger(),
             chat: MockChat()
         )
@@ -47,6 +51,13 @@ struct MockStarQuery: StarQuerying {
     var stars: [Star] = Star.fixtures
     func star(id: Int) -> Star? { stars.first { $0.id == id } }
     func starsInCone(ra: Double, dec: Double, radiusDeg: Double) -> [Star] { stars }
+}
+
+/// Returns the offline-fallback Saturn so previews and offline runs render the
+/// planet overlay without hitting the network.
+struct MockPlanetQuery: PlanetQuerying {
+    var position: SaturnPosition = .offlineFallback
+    func saturnPosition() async throws -> SaturnPosition { position }
 }
 
 /// In-memory journal; resets each launch.

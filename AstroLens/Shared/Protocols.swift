@@ -24,6 +24,16 @@ protocol StarQuerying {
     func starsInCone(ra: Double, dec: Double, radiusDeg: Double) -> [Star]
 }
 
+/// Planet ephemeris access. Mirrors `StarQuerying`: the data layer owns the
+/// implementation (currently Saturn only, via the Stellarium Web API), while the
+/// AR overlay and detail sheet consume its output. Async because the position is
+/// fetched off-device; callers poll it coarsely, never per frame.
+protocol PlanetQuerying {
+    /// Saturn's current sky position and physical state. Implementations should
+    /// degrade gracefully (offline fallback) rather than leave the sky empty.
+    func saturnPosition() async throws -> SaturnPosition
+}
+
 /// Observation journal logging. The journal team owns the implementation.
 protocol ObservationLogging {
     /// Log a star into the current session (creating one if needed).

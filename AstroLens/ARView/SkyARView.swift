@@ -18,6 +18,10 @@ struct SkyARView: View {
     @State private var selectedStar: Star?
     @State private var calibrating = false
 
+    /// Saturn's position, refreshed off the render path (see `loadSaturn`).
+    @State private var saturnPosition: SaturnPosition?
+    @State private var showSaturnDetail = false
+
     init() {}
 
     var body: some View {
@@ -36,6 +40,22 @@ struct SkyARView: View {
                 )
                 .allowsHitTesting(true)
 
+                // Planet overlay layer — drawn above the stars so the ringed
+                // Saturn glyph stays prominent and reliably tappable.
+                PlanetOverlayRenderer(
+                    saturn: saturnPosition,
+                    engine: engine,
+                    size: geo.size,
+                    onTap: { showSaturnDetail = true }
+                )
+                .allowsHitTesting(true)
+                .sheet(isPresented: $showSaturnDetail) {
+                    if let saturnPosition {
+                        SaturnDetailSheet(saturn: saturnPosition)
+                            .presentationDetents([.medium, .large])
+                    }
+                }
+
                 // Status + controls.
                 statusOverlay
             }
@@ -45,6 +65,7 @@ struct SkyARView: View {
                 viewSize = newSize
                 engine.screenSize = newSize
             }
+            .task { await loadSaturn() }
             .onDisappear { engine.stop() }
         }
         .preferredColorScheme(.dark)
@@ -64,6 +85,27 @@ struct SkyARView: View {
         engine.starQuery = services.starQuery
         services.alignment = engine          // publish to the rest of the app
         engine.start()
+    }
+
+    /// Fetches Saturn once on appear and then refreshes every 10 minutes.
+    /// Saturn drifts only ~2 arcmin/day, so this coarse poll keeps the overlay
+    /// current without ever touching the network on the render path. The loop is
+    /// tied to `.task`, so it cancels automatically when the view disappears.
+    private func loadSaturn() async {
+        var haveValue = false
+        while !Task.isCancelled {
+            if let pos = try? await services.planetQuery.saturnPosition() {
+                await MainActor.run { saturnPosition = pos }
+                haveValue = true
+            } else if !haveValue {
+                // Belt-and-suspenders: the real ephemeris already falls back
+                // internally, but never leave the sky planet-less.
+                await MainActor.run { saturnPosition = .offlineFallback }
+                haveValue = true
+            }
+            // 10 minutes.
+            try? await Task.sleep(nanoseconds: 600 * 1_000_000_000)
+        }
     }
 
     private func handleTap(_ star: Star) {

@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1527360812F720B1594EF8C4 /* SkyARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210CAA1F1D9520C65EE402D2 /* SkyARView.swift */; };
+		1582D7F248CF2AF3B40E1DF3 /* ClaudeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 892D4ADE6169523656923935 /* ClaudeClient.swift */; };
+		2585339583A42EA50856817E /* Protocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C12E0265E0DD112CA5B5B2 /* Protocols.swift */; };
+		2A4D3156D32FD9699CB8612F /* StarOverlayRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1217DE19D03EBCF064CF5120 /* StarOverlayRenderer.swift */; };
+		375D576023073F618B9FD116 /* HRDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ADC2E4721432B7E6A15A2FD /* HRDiagramView.swift */; };
+		3D9E0F0FBC51D95840A5A75D /* StarModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31DBC03B5A09FAE10A09ACA0 /* StarModel.swift */; };
+		42EC6980E32A6A783BE674E7 /* AstroLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 585A82AF0ECC423F5245A756 /* AstroLensApp.swift */; };
+		452FFB3D6CA9832ADCACE12F /* ObservationLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0FF5CD8E9E962B5F5F17A80 /* ObservationLog.swift */; };
+		4C2CC6CF778E58EEDA612607 /* BrightStarCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7829AE20870F7EDFCAC6DF5 /* BrightStarCatalog.swift */; };
+		55F8AE3570CA380A7A54A460 /* BrightStars.md in Resources */ = {isa = PBXBuildFile; fileRef = FE366F8F059E957AAE74923C /* BrightStars.md */; };
+		67382FFE389073FA04C4363E /* ObservationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 666B0858A4501AE95DFD8B96 /* ObservationModels.swift */; };
+		6B681131F3ED07B3B8E40F45 /* LifecycleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA09AD3F15C17663699FC1E /* LifecycleView.swift */; };
+		728CE8001700E14289FB58CB /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45BA49B8268E582B6383D499 /* AppServices.swift */; };
+		74ABDA5FFD70D4BB0EA6F8B9 /* ObservationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 912B77C52B26840EA135A101 /* ObservationDetailView.swift */; };
+		85A2C9A92D910DC1A5AF4FD5 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 0F930DE329666C66EF24928C /* GRDB */; };
+		88DEFD48115454123428524F /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A16ED73F15FC7BC45F6212D /* JournalView.swift */; };
+		9EBF802ED148C7C865AA0CBD /* SpectraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC62B278AB8BA9D86DE18CFB /* SpectraView.swift */; };
+		A4EA3B2AE8B8C90FAC34AA97 /* StarDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B3DC4C363EE1FDC73F097E /* StarDetailSheet.swift */; };
+		BFC7A057308479090712ACBD /* SpectralType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51251AEDBB3EE687DAD23F1D /* SpectralType.swift */; };
+		D1E7247570A09A8D3FFD34A2 /* SkyAlignmentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D2E5ADBE1454CFFDD7211C /* SkyAlignmentEngine.swift */; };
+		E137B4B402ECCEA45B50BFC0 /* SkyQueryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA9D29CCD3668FEDA0C4CB4 /* SkyQueryEngine.swift */; };
+		E465A3D3702A1D0C7F7AB713 /* PhysicsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 850ECFFD43E97BC86B935F62 /* PhysicsTabView.swift */; };
+		F8047A77653E6DAEAA1B0378 /* HYGDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52EE66EA0D66353F0F85E33C /* HYGDatabase.swift */; };
+		F80F5088B04CAB40787FBFBB /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = F162F79373E8E1F8254AB73D /* Keychain.swift */; };
+		FD26B77D1FDC130B45391BF7 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F721CEED595765BC0D3864C /* DesignSystem.swift */; };
+		FD9BE54E68C630A8140A24B8 /* ClaudeQAView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AB269873F3CBA7D825EE960 /* ClaudeQAView.swift */; };
+		AAAA1111BBBB2222CCCC3333 /* SaturnModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAA1111BBBB2222CCCC3332 /* SaturnModel.swift */; };
+		AAAA1111BBBB2222CCCC3335 /* SaturnEphemeris.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAA1111BBBB2222CCCC3334 /* SaturnEphemeris.swift */; };
+		AAAA1111BBBB2222CCCC3337 /* SaturnDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAA1111BBBB2222CCCC3336 /* SaturnDetailSheet.swift */; };
+		AAAA1111BBBB2222CCCC3339 /* PlanetOverlayRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAA1111BBBB2222CCCC3338 /* PlanetOverlayRenderer.swift */; };
+		AAAA1111BBBB2222CCCC3341 /* SaturnIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAA1111BBBB2222CCCC3340 /* SaturnIllustration.swift */; };
+		AAAA1111BBBB2222CCCC3343 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAA1111BBBB2222CCCC3342 /* LaunchView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		11B3DC4C363EE1FDC73F097E /* StarDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarDetailSheet.swift; sourceTree = "<group>"; };
+		1217DE19D03EBCF064CF5120 /* StarOverlayRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarOverlayRenderer.swift; sourceTree = "<group>"; };
+		1AB269873F3CBA7D825EE960 /* ClaudeQAView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeQAView.swift; sourceTree = "<group>"; };
+		210CAA1F1D9520C65EE402D2 /* SkyARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyARView.swift; sourceTree = "<group>"; };
+		2F721CEED595765BC0D3864C /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		31DBC03B5A09FAE10A09ACA0 /* StarModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarModel.swift; sourceTree = "<group>"; };
+		43D2E5ADBE1454CFFDD7211C /* SkyAlignmentEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyAlignmentEngine.swift; sourceTree = "<group>"; };
+		45BA49B8268E582B6383D499 /* AppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppServices.swift; sourceTree = "<group>"; };
+		51251AEDBB3EE687DAD23F1D /* SpectralType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectralType.swift; sourceTree = "<group>"; };
+		52C12E0265E0DD112CA5B5B2 /* Protocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocols.swift; sourceTree = "<group>"; };
+		52EE66EA0D66353F0F85E33C /* HYGDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HYGDatabase.swift; sourceTree = "<group>"; };
+		585A82AF0ECC423F5245A756 /* AstroLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstroLensApp.swift; sourceTree = "<group>"; };
+		666B0858A4501AE95DFD8B96 /* ObservationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationModels.swift; sourceTree = "<group>"; };
+		6A16ED73F15FC7BC45F6212D /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+		6ADC2E4721432B7E6A15A2FD /* HRDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HRDiagramView.swift; sourceTree = "<group>"; };
+		850ECFFD43E97BC86B935F62 /* PhysicsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsTabView.swift; sourceTree = "<group>"; };
+		892D4ADE6169523656923935 /* ClaudeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeClient.swift; sourceTree = "<group>"; };
+		912B77C52B26840EA135A101 /* ObservationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationDetailView.swift; sourceTree = "<group>"; };
+		A0FF5CD8E9E962B5F5F17A80 /* ObservationLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationLog.swift; sourceTree = "<group>"; };
+		B2F4DB19ECE65FBB29D1C9FC /* AstroLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AstroLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5BDEB0F76747CB8E00AC38A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B7829AE20870F7EDFCAC6DF5 /* BrightStarCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrightStarCatalog.swift; sourceTree = "<group>"; };
+		F162F79373E8E1F8254AB73D /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		FC62B278AB8BA9D86DE18CFB /* SpectraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectraView.swift; sourceTree = "<group>"; };
+		FCA09AD3F15C17663699FC1E /* LifecycleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifecycleView.swift; sourceTree = "<group>"; };
+		FCA9D29CCD3668FEDA0C4CB4 /* SkyQueryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyQueryEngine.swift; sourceTree = "<group>"; };
+		FE366F8F059E957AAE74923C /* BrightStars.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = BrightStars.md; sourceTree = "<group>"; };
+		AAAA1111BBBB2222CCCC3332 /* SaturnModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaturnModel.swift; sourceTree = "<group>"; };
+		AAAA1111BBBB2222CCCC3334 /* SaturnEphemeris.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaturnEphemeris.swift; sourceTree = "<group>"; };
+		AAAA1111BBBB2222CCCC3336 /* SaturnDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaturnDetailSheet.swift; sourceTree = "<group>"; };
+		AAAA1111BBBB2222CCCC3338 /* PlanetOverlayRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetOverlayRenderer.swift; sourceTree = "<group>"; };
+		AAAA1111BBBB2222CCCC3340 /* SaturnIllustration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaturnIllustration.swift; sourceTree = "<group>"; };
+		AAAA1111BBBB2222CCCC3342 /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1594D40D4D3C7C25F8BE58C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85A2C9A92D910DC1A5AF4FD5 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14B32241AC4EBE6CF8BC13AC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				585A82AF0ECC423F5245A756 /* AstroLensApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		58EFE5B019D272D609A5F5EE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B2F4DB19ECE65FBB29D1C9FC /* AstroLens.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6820D6A21632141661141C7C /* Physics */ = {
+			isa = PBXGroup;
+			children = (
+				6ADC2E4721432B7E6A15A2FD /* HRDiagramView.swift */,
+				FCA09AD3F15C17663699FC1E /* LifecycleView.swift */,
+				850ECFFD43E97BC86B935F62 /* PhysicsTabView.swift */,
+				FC62B278AB8BA9D86DE18CFB /* SpectraView.swift */,
+			);
+			path = Physics;
+			sourceTree = "<group>";
+		};
+		72C4F60B6EC5F3022DE5A477 /* Journal */ = {
+			isa = PBXGroup;
+			children = (
+				6A16ED73F15FC7BC45F6212D /* JournalView.swift */,
+				912B77C52B26840EA135A101 /* ObservationDetailView.swift */,
+				A0FF5CD8E9E962B5F5F17A80 /* ObservationLog.swift */,
+			);
+			path = Journal;
+			sourceTree = "<group>";
+		};
+		7983ED5315556DA19BED4A84 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FE366F8F059E957AAE74923C /* BrightStars.md */,
+				B5BDEB0F76747CB8E00AC38A /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		92C8E260AC32894450DA95CD /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				892D4ADE6169523656923935 /* ClaudeClient.swift */,
+				1AB269873F3CBA7D825EE960 /* ClaudeQAView.swift */,
+				F162F79373E8E1F8254AB73D /* Keychain.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		AB50A97ADF574C3B227A202A /* ARView */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA1111BBBB2222CCCC3338 /* PlanetOverlayRenderer.swift */,
+				43D2E5ADBE1454CFFDD7211C /* SkyAlignmentEngine.swift */,
+				210CAA1F1D9520C65EE402D2 /* SkyARView.swift */,
+				1217DE19D03EBCF064CF5120 /* StarOverlayRenderer.swift */,
+			);
+			path = ARView;
+			sourceTree = "<group>";
+		};
+		AAAA1111BBBB2222CCCC3331 /* Planets */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA1111BBBB2222CCCC3334 /* SaturnEphemeris.swift */,
+				AAAA1111BBBB2222CCCC3336 /* SaturnDetailSheet.swift */,
+				AAAA1111BBBB2222CCCC3332 /* SaturnModel.swift */,
+			);
+			path = Planets;
+			sourceTree = "<group>";
+		};
+		AAAA1111BBBB2222CCCC3350 /* Launch */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA1111BBBB2222CCCC3342 /* LaunchView.swift */,
+				AAAA1111BBBB2222CCCC3340 /* SaturnIllustration.swift */,
+			);
+			path = Launch;
+			sourceTree = "<group>";
+		};
+		B8826BE70D20D7DF975C7D37 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				45BA49B8268E582B6383D499 /* AppServices.swift */,
+				2F721CEED595765BC0D3864C /* DesignSystem.swift */,
+				666B0858A4501AE95DFD8B96 /* ObservationModels.swift */,
+				52C12E0265E0DD112CA5B5B2 /* Protocols.swift */,
+				51251AEDBB3EE687DAD23F1D /* SpectralType.swift */,
+				11B3DC4C363EE1FDC73F097E /* StarDetailSheet.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CCD575EAE271C4E4FD5B21DE = {
+			isa = PBXGroup;
+			children = (
+				E6F97207EEB3ACC28C6F6721 /* AstroLens */,
+				58EFE5B019D272D609A5F5EE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E38858AE65B83D4054151DB0 /* StarData */ = {
+			isa = PBXGroup;
+			children = (
+				B7829AE20870F7EDFCAC6DF5 /* BrightStarCatalog.swift */,
+				52EE66EA0D66353F0F85E33C /* HYGDatabase.swift */,
+				FCA9D29CCD3668FEDA0C4CB4 /* SkyQueryEngine.swift */,
+				31DBC03B5A09FAE10A09ACA0 /* StarModel.swift */,
+			);
+			path = StarData;
+			sourceTree = "<group>";
+		};
+		E6F97207EEB3ACC28C6F6721 /* AstroLens */ = {
+			isa = PBXGroup;
+			children = (
+				92C8E260AC32894450DA95CD /* AI */,
+				14B32241AC4EBE6CF8BC13AC /* App */,
+				AB50A97ADF574C3B227A202A /* ARView */,
+				72C4F60B6EC5F3022DE5A477 /* Journal */,
+				AAAA1111BBBB2222CCCC3350 /* Launch */,
+				6820D6A21632141661141C7C /* Physics */,
+				AAAA1111BBBB2222CCCC3331 /* Planets */,
+				7983ED5315556DA19BED4A84 /* Resources */,
+				B8826BE70D20D7DF975C7D37 /* Shared */,
+				E38858AE65B83D4054151DB0 /* StarData */,
+			);
+			path = AstroLens;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		83318BDB834AC0A1FA945D85 /* AstroLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18F4CE970A5DFBBBE96780D9 /* Build configuration list for PBXNativeTarget "AstroLens" */;
+			buildPhases = (
+				81DDBD33B56B142D73453F0C /* Sources */,
+				EAC45FB454C3994C9BD35090 /* Resources */,
+				1594D40D4D3C7C25F8BE58C7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AstroLens;
+			packageProductDependencies = (
+				0F930DE329666C66EF24928C /* GRDB */,
+			);
+			productName = AstroLens;
+			productReference = B2F4DB19ECE65FBB29D1C9FC /* AstroLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0E8F5B5C22A2B54377E19C82 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					83318BDB834AC0A1FA945D85 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 460637D7AB8D2B6D7B6EFE6A /* Build configuration list for PBXProject "AstroLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CCD575EAE271C4E4FD5B21DE;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9E4A99289C0DB4F9EE7C3A85 /* XCRemoteSwiftPackageReference "GRDB" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 58EFE5B019D272D609A5F5EE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				83318BDB834AC0A1FA945D85 /* AstroLens */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EAC45FB454C3994C9BD35090 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55F8AE3570CA380A7A54A460 /* BrightStars.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81DDBD33B56B142D73453F0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				728CE8001700E14289FB58CB /* AppServices.swift in Sources */,
+				42EC6980E32A6A783BE674E7 /* AstroLensApp.swift in Sources */,
+				4C2CC6CF778E58EEDA612607 /* BrightStarCatalog.swift in Sources */,
+				1582D7F248CF2AF3B40E1DF3 /* ClaudeClient.swift in Sources */,
+				FD9BE54E68C630A8140A24B8 /* ClaudeQAView.swift in Sources */,
+				FD26B77D1FDC130B45391BF7 /* DesignSystem.swift in Sources */,
+				375D576023073F618B9FD116 /* HRDiagramView.swift in Sources */,
+				F8047A77653E6DAEAA1B0378 /* HYGDatabase.swift in Sources */,
+				88DEFD48115454123428524F /* JournalView.swift in Sources */,
+				F80F5088B04CAB40787FBFBB /* Keychain.swift in Sources */,
+				6B681131F3ED07B3B8E40F45 /* LifecycleView.swift in Sources */,
+				74ABDA5FFD70D4BB0EA6F8B9 /* ObservationDetailView.swift in Sources */,
+				452FFB3D6CA9832ADCACE12F /* ObservationLog.swift in Sources */,
+				67382FFE389073FA04C4363E /* ObservationModels.swift in Sources */,
+				E465A3D3702A1D0C7F7AB713 /* PhysicsTabView.swift in Sources */,
+				2585339583A42EA50856817E /* Protocols.swift in Sources */,
+				1527360812F720B1594EF8C4 /* SkyARView.swift in Sources */,
+				D1E7247570A09A8D3FFD34A2 /* SkyAlignmentEngine.swift in Sources */,
+				E137B4B402ECCEA45B50BFC0 /* SkyQueryEngine.swift in Sources */,
+				9EBF802ED148C7C865AA0CBD /* SpectraView.swift in Sources */,
+				BFC7A057308479090712ACBD /* SpectralType.swift in Sources */,
+				A4EA3B2AE8B8C90FAC34AA97 /* StarDetailSheet.swift in Sources */,
+				3D9E0F0FBC51D95840A5A75D /* StarModel.swift in Sources */,
+				2A4D3156D32FD9699CB8612F /* StarOverlayRenderer.swift in Sources */,
+				AAAA1111BBBB2222CCCC3339 /* PlanetOverlayRenderer.swift in Sources */,
+				AAAA1111BBBB2222CCCC3333 /* SaturnModel.swift in Sources */,
+				AAAA1111BBBB2222CCCC3335 /* SaturnEphemeris.swift in Sources */,
+				AAAA1111BBBB2222CCCC3337 /* SaturnDetailSheet.swift in Sources */,
+				AAAA1111BBBB2222CCCC3341 /* SaturnIllustration.swift in Sources */,
+				AAAA1111BBBB2222CCCC3343 /* LaunchView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		389C6FA87FA50E4ADA5AA14B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6D31095B54679B465DF4D75E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		81B08976E1ABADE47C3B5E98 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9HCS9FF6M;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AstroLens/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.astrolens.AstroLens;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E12008BFC437723D3E79D7F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9HCS9FF6M;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AstroLens/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.astrolens.AstroLens;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18F4CE970A5DFBBBE96780D9 /* Build configuration list for PBXNativeTarget "AstroLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E12008BFC437723D3E79D7F6 /* Debug */,
+				81B08976E1ABADE47C3B5E98 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		460637D7AB8D2B6D7B6EFE6A /* Build configuration list for PBXProject "AstroLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D31095B54679B465DF4D75E /* Debug */,
+				389C6FA87FA50E4ADA5AA14B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9E4A99289C0DB4F9EE7C3A85 /* XCRemoteSwiftPackageReference "GRDB" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0F930DE329666C66EF24928C /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9E4A99289C0DB4F9EE7C3A85 /* XCRemoteSwiftPackageReference "GRDB" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0E8F5B5C22A2B54377E19C82 /* Project object */;
+}
